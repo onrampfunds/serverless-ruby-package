@@ -44,6 +44,10 @@ class PackageRubyBundlePlugin {
     switch (this.serverless.service.provider.runtime) {
       case 'ruby2.7':
         return '2.7.0';
+      case 'ruby3.2':
+        return '3.2.0';
+      case 'ruby3.3':
+        return '3.3.0';
       default:
         return '3.2.0';
     }
@@ -54,6 +58,10 @@ class PackageRubyBundlePlugin {
     switch (this.serverless.service.provider.runtime) {
       case 'ruby2.7':
         return '2.7.0';
+      case 'ruby3.2':
+        return '3.2.0';
+      case 'ruby3.3':
+        return '3.3.0';
       default:
         return '3.2.0';
     }
@@ -146,7 +154,7 @@ class PackageRubyBundlePlugin {
   }
 
   warnOnUnsupportedRuntime(){
-    const runtimes = ['ruby2.7', 'ruby3.2'];
+    const runtimes = ['ruby2.7', 'ruby3.2', 'ruby3.3'];
 
     if (this.config.debug){
       this.log(`platform: ${process.platform}`);
